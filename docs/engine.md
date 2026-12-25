@@ -80,7 +80,7 @@ point. The packers reject overlap with the resident program.
 | --- | ---: | --- |
 | Dracula | 10,813 | Five lamps, flight and perch data |
 | Castle | 14,122 | Jump nodes, doors, prone wolves and sorted post choices |
-| Cemetery | 11,430 | Three maze layouts, a shared tile dictionary and three colour states |
+| Cemetery | 11,398 | Three maze layouts, a shared tile dictionary and three colour states |
 
 The castle leaves 214 bytes in the window. The cemetery stores no file data
 from `$8D00` upward. On entry, `expand_maze` expands the round's layout in place
@@ -88,6 +88,9 @@ and builds page-indexed lists for gates, walls and floor in that space.
 A respawn uses the expanded buffers directly. The second and third layouts
 reuse art from the first, including two decorative substitutes. Navigation and
 visible gates are checked against the arcade grid independently of the artwork.
+The arcade floors are much darker than C64 red and green. The floor glyph lights
+one pixel in four over black, so the player's red hair stands out in all three
+colour states. Closed gates use one ink on black in their own colour.
 On a switch, the renderer updates interactive gates first and spends the
 remaining raster time on walls and floor. In the castle, both door pairs can
 interrupt an ongoing moon or candle repaint. The asset generator verifies that

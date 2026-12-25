@@ -91,6 +91,73 @@ def palette_patches(header):
     return commands
 
 
+FLOOR = bytes([0x88, 0x22] * 4)
+
+
+def darken_maze(charset, screen, colors, commands):
+    """Dim the floor with black pixels and give every gate its own colour.
+
+    The arcade floor is far darker than C64 red or green, so the red hair
+    stands out. Colour RAM only offers inks 0-7 here, hence the pattern.
+    """
+    # Glyph 160 is the blank space of the status panel.
+    solid, gates = 161, 162
+    assert not any(charset[solid * 8 : (gates + 4) * 8])
+    charset[solid * 8 : solid * 8 + 8] = b'\xff' * 8
+    # Sky and moon cells keep the solid glyph.
+    for cell in range(1000):
+        if screen[cell] == 1 and colors[cell] == 3:
+            screen[cell] = solid
+    for op, patch in commands.items():
+        if op not in (7, 8, 9):
+            for cell, (glyph, ink) in patch.items():
+                if glyph == 1:
+                    patch[cell] = solid, ink
+    charset[8:16] = FLOOR
+    # Two upright and two level halves. Keep the lit pixels as one ink.
+    for i, glyph in enumerate((63, 64, 65, 66)):
+        for row, value in enumerate(charset[glyph * 8 : glyph * 8 + 8]):
+            charset[(gates + i) * 8 + row] = sum(
+                3 << bit for bit in (0, 2, 4, 6) if (value >> bit) & 3 >= 2
+            )
+    for op in (7, 8, 9):
+        for cell, (glyph, _) in commands[op].items():
+            closed = [k for k in (7, 8, 9) if commands[k][cell][0] != 1]
+            if glyph == 1 or len(closed) != 2:
+                continue
+            ink = (6, 5, 2)[({7, 8, 9} - set(closed)).pop() - 7]
+
+            def same(other):
+                return other in commands[op] and all(
+                    (commands[k][other][0] == 1) == (k not in closed) for k in (7, 8, 9)
+                )
+
+            part = (0 if same(cell + 40) else 1) if same(cell + 40) or same(cell - 40) else (
+                2 if same(cell + 1) else 3
+            )
+            commands[op][cell] = gates + part, ink
+    # Dim the floor pixels in multicolour tiles too. The switches stay bright.
+    variants = {}
+    for op, floor in zip((7, 8, 9), (14, 13, 10)):
+        for cell, (glyph, ink) in commands[op].items():
+            if ink & 7 != floor & 7 or glyph in (1, 42, 43, 48, 49):
+                continue
+            key = glyph, ink & 8
+            if key not in variants:
+                variants[key] = slot = gates + 4 + len(variants)
+                assert slot < 176 and not any(charset[slot * 8 : slot * 8 + 8])
+                for row, value in enumerate(charset[glyph * 8 : glyph * 8 + 8]):
+                    if not ink & 8:
+                        charset[slot * 8 + row] = value & FLOOR[row]
+                        continue
+                    lit = 0x33 if row & 1 else 0xCC
+                    for bit in (0, 2, 4, 6):
+                        if (value >> bit) & 3 == 3 and not (lit >> bit) & 3:
+                            value &= ~(3 << bit)
+                    charset[slot * 8 + row] = value
+            commands[op][cell] = variants[key], ink
+
+
 def load(number):
     first = number == 1
     folder = ROOT / 'build' / ('char-game' if first else f'char-stages/{number}')
@@ -123,6 +190,18 @@ def load(number):
             v for p in array(header, 'char_stage_packed_colors') for v in (p & 15, p >> 4)
         )
         commands = palette_patches((folder / 'bg-patches.h').read_text())
+        if number == 3:
+            # The supplied bottom switch has a grey centre. Reuse the round
+            # switch glyphs with red ink, as on the arcade screen.
+            screen, colors = bytearray(screen), bytearray(colors)
+            for cell, glyph in ((939, 42), (940, 43), (979, 48), (980, 49)):
+                assert 55 <= screen[cell] <= 58
+                screen[cell], colors[cell] = glyph, 10
+                for patch in commands.values():
+                    if cell in patch:
+                        patch[cell] = glyph, 10
+    if number == 3:
+        darken_maze(charset, screen, colors, commands)
     assert len(charset) == 2048 and len(screen) == len(colors) == 1000
     return folder, header, charset, sprites, bytearray(screen), bytearray(colors), commands
 
@@ -376,7 +455,7 @@ def still_actors(n, charset, screen, colors, sprites):
             # One slot per shape, shared by every segment of the tongue.
             for i in range(6):
                 first = (15 + i) * 64
-                install(84 + i, [row(v, (0, 3, 3, 3), 85) for v in sprites[first : first + 24 : 3]])
+                install(84 + i, [row(v, (0, 3, 3, 3)) for v in sprites[first : first + 24 : 3]])
         frames = (44, 45, 46, 47, 43) if n == 2 else (27, 28, 29, 30, 8)
         for stage, frame in enumerate(frames):
             for part in range(4):

@@ -254,6 +254,44 @@ def check_charged_gate(monitor, stop, game):
         game.check_clock(monitor)
 
 
+def check_maze_colors(args):
+    """Dark floors, red hair and a red switch in every state of the maze."""
+    game = Symbols(args.build, 'game')
+    direct = args.loader == 'kernal'
+    title = None if direct else Symbols(args.build, 'title')
+    entry = 'game' if direct else 'monster-bash'
+    with vice_session(args, args.output / 'maze-colors', entry) as (monitor, stop):
+        at = start_game(monitor, stop, game, title, 3)
+        for i in range(9):
+            monitor.write_byte(game.address('foes', 'flags') + i, 0)
+        blank = monitor.memory(0x4400 + 195, 2)
+        for glyph in blank:
+            assert not any(monitor.memory(0x6000 + glyph * 8, 8)), ('Panel space', glyph)
+        for color, x, y in ((1, 2, 27), (2, 13, 27), (0, 1, 15)):
+            # Step on a real switch, then stand on open floor.
+            for column, row, frames in ((x, y, 12), (6, 27, 4)):
+                monitor.write_byte(game.address('hero', 'x'), column * 8)
+                monitor.write_byte(game.address('hero', 'y'), row * 8)
+                stop(at, frames)
+            assert game.value(monitor, 'field', 'color') == color
+            floor = monitor.memory(0xD800 + 23 * 40 + 14, 1)[0] & 15
+            assert floor == (6, 5, 2)[color], (color, floor)
+            hair = monitor.memory(game.address('sc') + 2, 1)[0]
+            assert hair == 2, ('Hair changed colour', color, hair)
+            display = monitor.command(0x84, b'\x01\x00')  # VIC, indexed pixels
+            header_size, width, _, left, top = struct.unpack_from('<I4H', display)
+            start = header_size + 8 + (top + 23 * 8) * width + left
+            lit = sum(
+                display[start + 14 * 8 + row * width + x] & 15 != 0
+                for row in range(8)
+                for x in range(8)
+            )
+            assert 0 < lit <= 32, ('Floor too bright', color, lit)
+            pixel = display[start + 8 * width + 20 * 8] & 15
+            assert pixel == 2, ('Red switch centre', color, pixel)
+    return {'maze_colors': 3}
+
+
 def check_missing_house(monitor, stop, game):
     """A missing read must not accept even a matching stale header."""
     monitor.write_byte(game.address('field', 'state'), 6)
@@ -408,6 +446,7 @@ def main():
     args = parser.parse_args()
     args.build = args.build.resolve()
     results = [run(args, house) for house in (1, 2, 3)]
+    results.append(check_maze_colors(args))
     if args.loader == 'sparkle':
         results.append(run(args, 1, ntsc=True))
     report = json.dumps({'status': 'PASS', 'runs': results}, indent=2) + '\n'
