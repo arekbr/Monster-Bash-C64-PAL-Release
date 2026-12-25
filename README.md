@@ -71,3 +71,11 @@ Original [Monster Bash](https://www.sega.jp/history/arcade/product/8394/) arcade
 **VICE** provides `x64sc` for testing. The optional KERNAL disk uses **Exomizer** by **Magnus Lind** and `c1541` from VICE. **MAME** runs the arcade game for comparison.
 
 The [in-game credits](docs/credits.png) follow the instructions. Hold **C** or push up on the title screen to keep them in view.
+
+## License
+
+Our own code in this repository is available under the [MIT License](LICENSE). That covers the source, tools, tests and build files.
+
+The license does not cover the Monster Bash name, characters, graphics, sound or level data, including the copies on the D64 and in the screenshots. Those belong to their owners. Original game (C) SEGA 1982. This is a free fan-made port, not affiliated with or endorsed by SEGA.
+
+Sparkle and Oscar64 keep their own licenses: [LICENSE-Sparkle.txt](LICENSE-Sparkle.txt) and [licenses/GPL-3.0.txt](licenses/GPL-3.0.txt).
