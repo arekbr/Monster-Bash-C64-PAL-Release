@@ -1,0 +1,405 @@
+{
+  "format": 1,
+  "files": {
+    "assets/cloud-assets.h": {
+      "bytes": 2196,
+      "sha256": "068e28334a070f753ba27d6e5d08abedb09e8f04f0153734af0ac6a1c366c5af"
+    },
+    "assets/cloud-sprites.bin": {
+      "bytes": 128,
+      "sha256": "e7d5c0967cb98f4bfac935161c341dbda03053879c08ad78b65dafd8aa659ce6"
+    },
+    "assets/death-sprites.bin": {
+      "bytes": 576,
+      "sha256": "1af2048730825be6a8d04653bccee215862c82945a60d05b06e13dafb1cc62ce"
+    },
+    "assets/enemy-assets.h": {
+      "bytes": 1132,
+      "sha256": "ffd0ac4431ab70f66befa0bbb228594feaff0d6801ccd574fb61cd6f1cc93ced"
+    },
+    "assets/enemy-bitmap.bin": {
+      "bytes": 592,
+      "sha256": "f82e93699e03dd41f954be52463cd6d7124a632a2b0bc7e8009fc707a5087da4"
+    },
+    "assets/enemy-masks.bin": {
+      "bytes": 1184,
+      "sha256": "869d49f3372323cf5e5fd071735b5a7d2bc857cc69b78d34fd8ef2a9983b6745"
+    },
+    "assets/fg-castle-exit.h": {
+      "bytes": 263,
+      "sha256": "95afdf31fb6b0aa215d4841c39854d2b253d1bc9032e4d1a6cf2ce58358853c2"
+    },
+    "assets/fg-cemetery-exit-pal.h": {
+      "bytes": 382,
+      "sha256": "07048ce415a6b0603a82c633922620d1645009b314dd3f8771e1c10ae140de18"
+    },
+    "assets/fg-chameleon-finale-pal.h": {
+      "bytes": 539,
+      "sha256": "f9aa801c25ea250be53b58bca4b66eb5cba172d40c8f49ff752d04bb9ce4d1fe"
+    },
+    "assets/fg-doors.h": {
+      "bytes": 426,
+      "sha256": "adc84c3a7b8a8cd04a718b7131abe1456210f4024beb7b94caf7a6032f4e2c50"
+    },
+    "assets/fg-frank-finale.h": {
+      "bytes": 1515,
+      "sha256": "26c0687fcca27aff03dded9d23445affd7424650a0f95e5bdead0a667238acbb"
+    },
+    "assets/fg-frank-hits.h": {
+      "bytes": 140,
+      "sha256": "74fcadb387ff20fae7cb511dd46b30920ebc314289357730b77252ff9941ec02"
+    },
+    "assets/fg-frank-motion.h": {
+      "bytes": 3008,
+      "sha256": "8dde3a3db87a06ee2662252b50e9cb1e9eb021e05f30f8f7d88ac4cde8f391f9"
+    },
+    "assets/fg-frank.h": {
+      "bytes": 135,
+      "sha256": "100b84076058975586c6a69e0d860126f984f5980c256a489b1efb92e7d21550"
+    },
+    "assets/fg-lifecycle.h": {
+      "bytes": 1418,
+      "sha256": "f769100b7fc834085aa5df4e3307ef225955b1657aeb68302764c02bfc34518b"
+    },
+    "assets/fg-player-scene2.h": {
+      "bytes": 2436,
+      "sha256": "92001ad6d1e5efa8eab92dad8062fde520f498de6ee28e30838d568cbaf485c5"
+    },
+    "assets/fg-rebuild.h": {
+      "bytes": 1624,
+      "sha256": "1f944f73d39ef2c7580991c62fe7e176e6af57152822e950869680642527f5bf"
+    },
+    "assets/fg-records.h": {
+      "bytes": 1945,
+      "sha256": "5d09cd74d76e2a02ba6ce42d49ca592072f2a515878890b6c55ec87838003764"
+    },
+    "assets/fg-round-rules.h": {
+      "bytes": 479,
+      "sha256": "78024144bbf3ed82649540c2853bfb3d70541a90ffa8a88c415fe59b14417898"
+    },
+    "assets/fg-scene2-candles.h": {
+      "bytes": 917,
+      "sha256": "9ac68ed6648bfb3b1ed911932c15c71615a2d40622d47cb4835e138b185c03cb"
+    },
+    "assets/fg-scene2-death.h": {
+      "bytes": 188,
+      "sha256": "1a79f8a03cc95dd9e1465420214b3a7b095ae4dfcc18f80436c61ca53b6450e1"
+    },
+    "assets/fg-scene2-environment.h": {
+      "bytes": 1165,
+      "sha256": "468b07bbf673b5b419f6202e1152ba78a285b7ce8663bc55ca29b6e7b1144807"
+    },
+    "assets/fg-scene2-gameplay.h": {
+      "bytes": 1065,
+      "sha256": "cddce3087cc327c934344b73eef4170afbc8bb1608cf5ab5fa17097e2874480b"
+    },
+    "assets/fg-scene2-intro.h": {
+      "bytes": 4671,
+      "sha256": "6be96e6c9992f15dc03841f655113859e95535e8ba71710140c44c29f28907bc"
+    },
+    "assets/fg-scene2-pal-assets.h": {
+      "bytes": 17898,
+      "sha256": "b292acec0ba224c7d103766bb8e1ff3e7fd684157f46c43c41d5e95335223640"
+    },
+    "assets/fg-scene2-pal-frames.bin": {
+      "bytes": 1584,
+      "sha256": "e807feb7cecb034b489870be0e57817271c70e856bf15ff8f86f27007d122ff8"
+    },
+    "assets/fg-scene2-pal-frames.h": {
+      "bytes": 2395,
+      "sha256": "f3435c105fa58320b6838ae886038dfb73b0eece9257be0311986a76ce59f614"
+    },
+    "assets/fg-scene2-pal-intro.h": {
+      "bytes": 659,
+      "sha256": "04da7d137ba6602467bdc225a6cdc64c3cabe2a1f471414f00475b6e8d7909dd"
+    },
+    "assets/fg-scene2-policy.h": {
+      "bytes": 417,
+      "sha256": "5791cb552cf50d22fa55d84340be764aa958446f14c93b1d82ea8f08ca69fa6f"
+    },
+    "assets/fg-scene2.h": {
+      "bytes": 3509,
+      "sha256": "f8325276c5a0ba426a892af64e1d2566f0e7d1109155c75f402d8d170c1d3556"
+    },
+    "assets/fg-scene3-decisions.h": {
+      "bytes": 134,
+      "sha256": "fc7c37b69968f422e772b998c536a626297b1e85ff5d894b8309f0c05e785d8e"
+    },
+    "assets/fg-scene3-gameplay-pal.h": {
+      "bytes": 4837,
+      "sha256": "1a6ac50534eb7817bbc45e7401086c30f933e9d6912596b452773f0bbeb427db"
+    },
+    "assets/fg-scene3-intro-pal.h": {
+      "bytes": 14585,
+      "sha256": "0ed18d5523c50f2cba6b8edb24c37ce83ae7f541bc3d355765c4c5d72f676cf1"
+    },
+    "assets/fg-scene3-launch.h": {
+      "bytes": 381,
+      "sha256": "3516f19f0e49c057cbddc8752f1e34ef162fb872dd6f04000670515e26899cd4"
+    },
+    "assets/fg-scene3-motion.h": {
+      "bytes": 248,
+      "sha256": "3f408e752709e97efa301e72eabd022460630c01c07c83abac8cc7356d557ca8"
+    },
+    "assets/fg-scene3-navigation.h": {
+      "bytes": 859,
+      "sha256": "e449c5c98fa57ff57b6ed529fa279636d8c31a6f8495dc6db16b8cda99a41384"
+    },
+    "assets/fg-scene3-pal-assets.h": {
+      "bytes": 20576,
+      "sha256": "4025be8b936296264b2992bdd506db38d2d61015ead5bdd8836806ab8eb3e373"
+    },
+    "assets/fg-scene3-pal-frames.bin": {
+      "bytes": 3376,
+      "sha256": "893a9d708fd97dd5b2f3755e93deacc05b2de667f983cc7fb06868ea864b9d43"
+    },
+    "assets/fg-scene3-pal-frames.h": {
+      "bytes": 2695,
+      "sha256": "459bebda0e171ac05505f63a7e5c300a457c5b343754c349a7c04530847993af"
+    },
+    "assets/fg-scene3-policy.h": {
+      "bytes": 458,
+      "sha256": "6c2759aa840466dfaac172684fa1b2b7bfdf2afea4d3e1aa37c3a8717f927d1d"
+    },
+    "assets/fg-scene3-pull.h": {
+      "bytes": 393,
+      "sha256": "9e6b1f26c89e2d466995971875c926806eba518ebead9327dbbd7d0f837a1041"
+    },
+    "assets/fg-scene3-stop.h": {
+      "bytes": 196,
+      "sha256": "d7b4422b026fc459612b60e47fd578b2575aa1ebf14f911204e4b4e45e4d7a0e"
+    },
+    "assets/fg-scene3-tongue-pal.h": {
+      "bytes": 668,
+      "sha256": "3872e72473bab787a0e905a91b9446cee6c5da763461a1fba1154fb41aab29af"
+    },
+    "assets/fg-scene3.h": {
+      "bytes": 2826,
+      "sha256": "43bfe3448528a79a679ecccfc16c4be62d7e244f287e3ad371bd38f1f7219039"
+    },
+    "assets/fg-shot-descriptor.h": {
+      "bytes": 381,
+      "sha256": "c79c73ac471077c7731eff5fc6b55794c143be5dde738ca7a70abeed97d5bbb7"
+    },
+    "assets/fg-spider-death-pal.h": {
+      "bytes": 477,
+      "sha256": "8166f208f7dcb0d045744b0d447bbc08c8865c9fbd4a62c709239c13ea568cf2"
+    },
+    "assets/fg-spider-respawn-pal.h": {
+      "bytes": 758,
+      "sha256": "bcafa61d30cb5cc5d3e9517b9663e47d333a234477291725b656d5d562baa9d5"
+    },
+    "assets/fg-startup.h": {
+      "bytes": 4069,
+      "sha256": "3883f17a70a5d028cf7ec747e143cede6a142b7568d6b18f1830874710934f2e"
+    },
+    "assets/fg-wolf-handler.h": {
+      "bytes": 4172,
+      "sha256": "fa386bc2a4e5cc1b7598d5b8ecbb355805d19b7d6cfbefb1ab9a36fac1b125fb"
+    },
+    "assets/fg-wolf-pose.h": {
+      "bytes": 322,
+      "sha256": "1924a42cff32eed23da1359d6186745e51dd2630fc223a43c86f6c99721bbc8a"
+    },
+    "assets/firing-masks.h": {
+      "bytes": 2399,
+      "sha256": "a57cb2b4b8b546bb61076f9bc380603e245bd9ad44f7d393062ce9dc7bdbf330"
+    },
+    "assets/firing-sprites.bin": {
+      "bytes": 1536,
+      "sha256": "f90aa1dc260d1baf48d986545478f05d51696c8ace6e9f2b7c30ed385ad76cc1"
+    },
+    "assets/house-navigation.h": {
+      "bytes": 1363,
+      "sha256": "7e2f13508f5c165f7edbed270bd7cf99d4103e784a2a3585f21b5e49535e8941"
+    },
+    "assets/hud-digits.bin": {
+      "bytes": 80,
+      "sha256": "9dff3d0a19061ae93617ec0ff41ef4a11d7405251c9c0795aeb2660e88fb54c1"
+    },
+    "assets/interactions.h": {
+      "bytes": 3323,
+      "sha256": "701e582a59085a665fee20f1979c45393528ca0f07b4fe9b32e69ae37da0c0f0"
+    },
+    "assets/player-sprites.bin": {
+      "bytes": 3072,
+      "sha256": "c4a78282f9d26c14e44b04faf2ed0a7b123f39ff6829dd24e3128cdadb0577f8"
+    },
+    "assets/projectile-assets.h": {
+      "bytes": 1931,
+      "sha256": "dd8c45f47c863cdf13593bdeba536c76a31e106eb0cd749ad8ab619737f81e0f"
+    },
+    "assets/projectile-sprites.bin": {
+      "bytes": 256,
+      "sha256": "cf8bb6eb52450f112d300b8133acd5f1fd78caae6bbc5926495a15141225284d"
+    },
+    "assets/render-pairs.bin": {
+      "bytes": 618,
+      "sha256": "31661361a61a7686d5c16ce41f3dbc1642344f988a83bde198b4f6c59d90f527"
+    },
+    "assets/render-patches.bin": {
+      "bytes": 4344,
+      "sha256": "21adfd8042615dcd0eaf033d19b47116bc5d80d18ab36f227efcbfb32a5c85e3"
+    },
+    "assets/render-tiles.bin": {
+      "bytes": 1584,
+      "sha256": "086b7e112c573fb5bc59246fb1d0b285e9e9b95e60a53deb009388e5f5c838fd"
+    },
+    "assets/roof-sprites.bin": {
+      "bytes": 320,
+      "sha256": "57c7cefac1a7c23b270a481e655f314c81d3546b0c1a306dc20627cd1eedd80e"
+    },
+    "assets/score-font.bin": {
+      "bytes": 80,
+      "sha256": "f8c2d7b7d772ca12c71251f172932f8ddac94a6534850ff9c2016fb36ecfc6a3"
+    },
+    "assets/status-glyphs.bin": {
+      "bytes": 240,
+      "sha256": "5d4de4b29174624711a36b519a9d3d9c06b21560777bf712a85c734c41029662"
+    },
+    "build/char-game/actor-sprites.bin": {
+      "bytes": 6144,
+      "sha256": "1389cadc940f053d5df5a44a2c88340dabd863eaa1d7138eb5fb8de8a9a412af"
+    },
+    "build/char-game/char-game-assets.h": {
+      "bytes": 7780,
+      "sha256": "d8f314a358549af1eae6f6f406324566020d838a9633c70180ecec1afcc58116"
+    },
+    "build/char-game/charset.bin": {
+      "bytes": 2048,
+      "sha256": "86e3086750b4542df49bdc68c0b5a52c89b1ef76c28bab528732507c55ee0584"
+    },
+    "build/char-game/cloud-frame-map.h": {
+      "bytes": 702,
+      "sha256": "af4177d214625d656a30cac7e6785afd58d694e788c81376a6000368310a7414"
+    },
+    "build/char-game/cloud-sprites-low.bin": {
+      "bytes": 576,
+      "sha256": "4d7af541639cdfe295ca34f719ec153137dc0ad4c5a1c463ce375bcd97f74f0f"
+    },
+    "build/char-game/color.bin": {
+      "bytes": 1000,
+      "sha256": "7e9e651a32e1f0fff3fed59cca2542cbd6a4c6ffdf56e7f6d8692dda98c84f15"
+    },
+    "build/char-game/enemy-mc-rows.h": {
+      "bytes": 4275,
+      "sha256": "5e374f039c150b0fbb7c5591c5d824def6317a19e4727bee3917c5ae7e8a6e21"
+    },
+    "build/char-game/screen.bin": {
+      "bytes": 1000,
+      "sha256": "c23d734ed8623b3ca9b422eb8f139e42f87272cc02298c7e8346d120b83d8ada"
+    },
+    "build/char-game/top-moon-clean.bin": {
+      "bytes": 48,
+      "sha256": "8d9771f415c5ab4014811812e826d991308932312195cdac02b0c8872d351105"
+    },
+    "build/char-game/top-roof-padded.bin": {
+      "bytes": 512,
+      "sha256": "7d9e6d727cdf340349d534431d0780096fc2ca343574bafb5290ba811534798e"
+    },
+    "build/char-stages/2/actor-sprites-low.bin": {
+      "bytes": 576,
+      "sha256": "4ae0d913b57a08adfc4e4e6408684b7258498a2ac8daa683751d080a062ae4d3"
+    },
+    "build/char-stages/2/actor-sprites-tail.bin": {
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    "build/char-stages/2/actor-sprites.bin": {
+      "bytes": 6144,
+      "sha256": "a83d9a2061b2a099d371e8844f082b3f789d90600440a5465134f90307e05c0c"
+    },
+    "build/char-stages/2/bg-patches.h": {
+      "bytes": 8814,
+      "sha256": "6cadd17c9df8741f27fb6ee55f670ba59b027468ca5861117c08a14e0967837f"
+    },
+    "build/char-stages/2/charset.bin": {
+      "bytes": 2048,
+      "sha256": "4cc8b59ad53625bcbdc17d12ccc7aa1750c5095d03d33644b856bd668e8f9006"
+    },
+    "build/char-stages/2/frame-data.h": {
+      "bytes": 3565,
+      "sha256": "bfeb5051e51f964fd4602a1bdb6e77b9bf40e59a5efd7f4d96c7d0dd5ef3076e"
+    },
+    "build/char-stages/2/frame-lookup.h": {
+      "bytes": 4864,
+      "sha256": "ee2f9007996b9f8732a6a890b01740800894da88342b2ab06be977f161fc2f6d"
+    },
+    "build/char-stages/2/hit-masks.h": {
+      "bytes": 9355,
+      "sha256": "cf6dacd5fc659efcfcba9b11dc008769d11bf5d3127a2e347a415eea3bac8e10"
+    },
+    "build/char-stages/2/stage-assets.h": {
+      "bytes": 8856,
+      "sha256": "4e9080e5b4fce26df57b2c0643862fed2aeabf4a488ca965b6d0836ee0f7fc10"
+    },
+    "build/char-stages/2/top-sprites.bin": {
+      "bytes": 128,
+      "sha256": "fd24b03408a45f6ce09c332e721cc51748d773a51962ea9f71745a63c28571c6"
+    },
+    "build/char-stages/3/actor-sprites-low.bin": {
+      "bytes": 576,
+      "sha256": "82e334228b3ece0cad2ddbad321baf4dd92e43604be4726e1420cbd9025c4eb3"
+    },
+    "build/char-stages/3/actor-sprites-tail.bin": {
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    "build/char-stages/3/actor-sprites.bin": {
+      "bytes": 6144,
+      "sha256": "c59ddbc8eee7d1e85432732abb7848d33b4a18ec6a7057a4e4223e1e61b90d63"
+    },
+    "build/char-stages/3/bg-patches.h": {
+      "bytes": 12040,
+      "sha256": "6a69d390c653e5cc1b0393ece740f9e744c5f209fb0252741a0d78703bb465fe"
+    },
+    "build/char-stages/3/charset.bin": {
+      "bytes": 2048,
+      "sha256": "6bf8bc2def1488344e365f675a0b08fc3b03479f71b7e7e0a7663e891c4576cf"
+    },
+    "build/char-stages/3/frame-data.h": {
+      "bytes": 2897,
+      "sha256": "8334417ac7a13dc9bb46bb9fef413996bf3b6bbe399efe23a025a2e1de39a148"
+    },
+    "build/char-stages/3/frame-lookup.h": {
+      "bytes": 5288,
+      "sha256": "13e532357f4b7bd95770ff311f573aaf0e22da054cb11eff6494c96566dea54e"
+    },
+    "build/char-stages/3/hit-masks.h": {
+      "bytes": 8499,
+      "sha256": "fdf98215926645d2a3d47965b52504908be1e5811cf67b8c140253b4df5c8092"
+    },
+    "build/char-stages/3/stage-assets.h": {
+      "bytes": 7918,
+      "sha256": "c0712693269e984a61a7f27e9715eeb5dedd728196f095542b71dcba8870beb0"
+    },
+    "build/char-stages/3/top-sprites.bin": {
+      "bytes": 128,
+      "sha256": "3ebff77c75376bfc5f842e308a97e76f59a30d8bc017e86af747827e5aa3e476"
+    },
+    "assets/fg-sound-assets.h": {
+      "bytes": 2012,
+      "sha256": "70b9d0fa04a2227bcffa19e84aaeebf4ffc66a3cd253619a4bf3e5bdef38440b"
+    },
+    "assets/frontend-charset.bin": {
+      "bytes": 2048,
+      "sha256": "abb22778abb2843d705b8713c725a0fb599e36c57c7f6d82f47bbbc28c0d6370"
+    },
+    "assets/frontend-logo.bin": {
+      "bytes": 96,
+      "sha256": "5a36c61d03e081c43b15a290299eec3164016abbaeadb2ce3306457347d23941"
+    },
+    "assets/frontend-lightning.bin": {
+      "bytes": 1000,
+      "sha256": "8bea638023a08167c43f0e5b3e7fcd1fb823fcb1f8c9d7a8389fca782ef66428"
+    },
+    "assets/sid-notes.bin": {
+      "bytes": 2048,
+      "sha256": "5d4db036dc91e3681c7c3f1cde22faacbce613230459f1e7867cd18866a7a18c"
+    },
+    "assets/sid-voices.bin": {
+      "bytes": 16,
+      "sha256": "fe8e431e9dca8aef6642509d298a861bea894947c0977d90379b67bb33edf792"
+    }
+  }
+}

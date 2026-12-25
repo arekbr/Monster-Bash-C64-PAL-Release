@@ -1,0 +1,94 @@
+MONSTER BASH
+Commodore 64  /  PAL  /  One player
+====================================
+
+GET STARTED
+
+Make a copy of monster-bash.d64. The game saves the five best scores on
+the disk you play from. Keep the original as a spare.
+
+Mount the copy in drive 8 or transfer the whole image to a floppy. Use a
+single 1541. In VICE, choose a PAL C64, enable true drive emulation and
+turn off virtual device traps for drive 8. Leave the disk in the drive.
+
+Type these two commands, pressing RETURN after each one.
+
+    LOAD"MONSTER-BASH",8,1
+    RUN
+
+Plug a joystick into port 2 and press FIRE to start. Allow about eight
+seconds for the first house to load. Release FIRE and press it again to
+skip the PLAYER 1 or ROUND card.
+
+ON THE TITLE SCREEN
+
+    Left                High scores
+    Right               How to play
+    Up or C             Credits. Hold to keep them on screen.
+    FIRE                Start the game
+
+Push left or right to leave the credits. From the high scores, push
+right to return to the title. From the instructions, push left.
+
+THE SWORD
+
+Move the joystick to walk, climb and aim. Tap FIRE once per shot.
+Use ordinary shots to clear a path through the smaller creatures. A hit
+will slow down Dracula or Frankenstein, but it takes a Superzap to beat
+the master of a house.
+
+Walk through the flashing sword to charge one Superzap. If the sword is
+dark, light a candle by walking past it. Let your earlier shots clear.
+Get a clear line to the master, turn to face him and tap FIRE. Missed?
+Go back for another charge.
+
+THE THREE HOUSES
+
+Dracula's house
+    The sword can be flashing as soon as you enter. Head up the ladders
+    and watch for bats. A single candle lights the sword. For an extra
+    1,000 points, get all five candles burning at the same time.
+
+Frankenstein's castle
+    Watch for two doors lighting up together. Push up at one and you
+    come out of the other. The doors close after you pass through.
+    Watch where the wolves are waiting before you take a shortcut.
+
+Chameleon Man's graveyard
+    Step on a coloured switch to open a route through the gates. Watch
+    out for Chameleon Man's tongue. Clear the graveyard to start the
+    next round at Dracula's house with your score and lives intact.
+
+SCORING
+
+    Each candle                         100
+    All five alight together         1,000 extra
+    Master of a house                1,000 plus the remaining bonus
+
+You start with three lives. Reaching 10,000 points earns one extra life
+per game.
+
+HIGH SCORES
+
+After GAME OVER, release FIRE and press it again. If you made the top
+five, push up or down to change a letter and left or right to move the
+cursor. Press FIRE to save all three initials. Press again to play.
+
+DISK IS READ ONLY means the disk is write-protected. Use a writable copy
+if you want to keep your scores. DISK WRITE FAILED means the game could
+not verify the new table. Keep the disk in the drive and check your copy
+before the next session. You can still start another game.
+
+CREDITS
+
+Original arcade game designed and programmed by Steve Hanawa.
+Original game (C) SEGA 1982.
+
+Sparkle loader by Sparta/OMG. See LICENSE-Sparkle.txt for the license.
+
+Built with Oscar64 by drmortalwombat and contributors.
+See GPL-3.0.txt for the license supplied with Oscar64.
+
+VICE provides x64sc for testing. The optional KERNAL disk uses
+Exomizer by Magnus Lind and c1541 from VICE. The arcade comparisons
+run in MAME.

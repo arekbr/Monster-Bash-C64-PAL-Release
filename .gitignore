@@ -1,0 +1,11 @@
+/assets/
+/build/
+*.zip
+*.prg
+*.d64
+!/release/monster-bash.d64
+*.vsf
+*.rom
+__pycache__/
+.venv/
+.DS_Store
